@@ -24,7 +24,7 @@ Building scalable software and AI-powered applications.
 
 ## 📂 Featured Projects
 
-- [![Portfolio](https://shields.io)](https://krmilan-portfolio-frontend.vercel.app/)
+- 🌐 **[Portfolio](https://krmilan-portfolio-frontend.vercel.app/)** - AI-powered Chat Assistant Personal Website
 - 🏦 **[ledgr-ai](https://github.com/krmilan/ledgr-ai)** — AI-powered financial ledgering system
 
 ## 📄 Resume
